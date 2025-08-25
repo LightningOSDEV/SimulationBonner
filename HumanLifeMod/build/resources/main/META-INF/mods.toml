@@ -1,0 +1,24 @@
+
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="humanlifemod"
+version="1.0.0"
+displayName="Human Life Mod"
+description="Smart human NPCs with POIs, asphalt road following, and optional Automobility driving."
+
+[[dependencies.humanlifemod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.humanlifemod]]
+modId="automobility"
+mandatory=false
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
